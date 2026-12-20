@@ -19,7 +19,7 @@ jobs:
   archive-and-deploy:
     name: Archive and deploy
     # Only the self-hosted Mac with Xcode 27 builds and uploads ImgZen.
-    runs-on: [self-hosted, xcode-27]
+    runs-on: [self-hosted, macOS]
 
     steps:
       - name: Select the newest Xcode
